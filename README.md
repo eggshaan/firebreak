@@ -8,6 +8,10 @@ Built for **STEM for Tomorrow 2026** (Environmental Science & Sustainability / M
 
 ## Try it
 
+**Live demo: https://firebreak-phi.vercel.app/** (press "Oct 20, 1991", then "1991 ignition point").
+
+Or run it locally:
+
 ```bash
 npm install
 npm run dev        # http://localhost:5173
