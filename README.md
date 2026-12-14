@@ -81,7 +81,7 @@ React + TypeScript + Vite, MapLibre GL for the 3D terrain map. The fire model (`
 
 ### AI tools disclosure
 
-This project was built during the hackathon with **Claude Code** (Anthropic's AI coding assistant), which wrote most of the code under the author's direction. The author chose the idea, the region, the 1991 scenario and the design, and reviewed the results. The validation numbers above come from running the tests, and the reference values were checked against the original Anderson (1982) report.
+This project was built during the hackathon with **Claude Code** (Anthropic's AI coding assistant). Claude Code proposed the idea (the author picked it from three options it suggested), researched the fire-science papers, wrote nearly all of the code and documentation, and ran the tests and browser checks. The author chose the project and approved each step. The validation numbers above come from running the tests, and the reference values were checked against the original Anderson (1982) report.
 
 ## Licence
 
